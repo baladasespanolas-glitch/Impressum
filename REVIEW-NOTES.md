@@ -4,7 +4,7 @@ User authorised updating the existing GitHub Pages legal page for monetised YouT
 
 Removed placeholder brackets, address typo, superseded TMG/RStV references and blanket claims of ownership over all AI-generated content. Added platform disclosures, own/platform responsibilities, Facebook Insights, subscription/payment visibility limits, GitHub Pages hosting and email handling. No form, checkout or tracking added.
 
-Pending factual verification: W-IdNr./USt-IdNr. (user asked; none invented); actual Facebook account type/Insights settings and subscription flow. Facebook Insights wording explicitly applies to a page with that feature. No assertion of complete legal certification. Provider transfer details and agreements should be reviewed against actual settings.
+The user supplied a BZSt assignment letter confirming W-IdNr. DE458831361, now disclosed under that label. A separate screenshot labels the same number USt-IdNr., but is not used as proof of a VAT ID. No suffix or separate VAT ID invented. Remaining factual verification: actual Facebook account type/Insights settings and subscription flow. Facebook Insights wording explicitly applies to a page with that feature. No assertion of complete legal certification. Provider transfer details and agreements should be reviewed against actual settings.
 
 Official references consulted:
 - https://www.gesetze-im-internet.de/ddg/__5.html
